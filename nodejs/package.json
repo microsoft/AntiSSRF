@@ -47,7 +47,7 @@
         "follow-redirects": "^1.16.2",
         "node-fetch": "^3.3.2",
         "prettier": "^3.9.10",
-        "tar": "^7.5.22",
+        "tar": "^8.0.2",
         "typescript": "^5.9.3",
         "typescript-eslint": "^8.72.1"
     },
